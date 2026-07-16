@@ -1,0 +1,625 @@
+age,brand,model,price,rating,country,review_date,verified_purchase,battery_life_rating,camera_rating,performance_rating,design_rating,display_rating,source
+45,Realme,Realme 12 Pro,337.31,2,India,2023-11-06,True,1,1,3,2,1,Amazon
+18,Realme,Realme 12 Pro,307.78,4,Brazil,2023-03-30,True,3,2,4,3,2,Flipkart
+27,Google,Pixel 6,864.53,4,India,2022-12-07,True,3,5,3,2,4,AliExpress
+19,Xiaomi,Redmi Note 13,660.94,3,UAE,2025-03-11,False,1,3,2,1,2,Amazon
+38,Motorola,Edge 50,792.13,3,Brazil,2023-09-29,True,3,3,2,2,1,BestBuy
+38,Apple,iPhone 14,948.79,5,Brazil,2023-06-27,False,5,4,5,5,4,AliExpress
+40,OnePlus,OnePlus 12,420.13,3,UAE,2024-03-27,False,3,3,2,1,2,eBay
+39,Apple,iPhone SE,1443.76,2,Australia,2024-04-08,True,2,1,2,2,2,Amazon
+32,Realme,Realme 12 Pro,275.73,4,Germany,2024-10-04,False,4,3,2,3,3,eBay
+31,OnePlus,OnePlus Nord 3,545.57,3,Australia,2025-02-25,True,2,2,3,3,2,BestBuy
+20,Realme,Realme 12 Pro,462.3,3,UK,2025-04-05,True,4,1,3,5,2,eBay
+30,Xiaomi,Mi 13 Pro,495.45,2,Canada,2024-01-14,True,1,2,1,2,1,Amazon
+18,Motorola,Moto G Power,404.64,5,Brazil,2024-06-03,True,5,5,3,5,5,AliExpress
+32,Realme,Realme Narzo 70,247.88,2,Canada,2024-05-19,False,1,3,2,1,2,eBay
+39,Samsung,Galaxy Note 20,1146.49,3,UK,2025-09-17,True,2,3,1,2,3,BestBuy
+19,Realme,Realme Narzo 70,262.0,2,Brazil,2025-07-04,False,2,1,2,2,1,Flipkart
+18,Google,Pixel 7a,1010.68,4,USA,2024-06-02,True,4,4,3,4,4,Flipkart
+39,Motorola,Razr 40,678.98,2,Brazil,2024-03-08,True,2,1,2,1,1,AliExpress
+18,Xiaomi,Poco X6,432.8,5,Germany,2024-02-24,True,4,5,5,3,4,Amazon
+43,Realme,Realme Narzo 70,403.17,5,Australia,2025-03-21,True,5,5,5,5,4,eBay
+46,Apple,iPhone SE,1470.12,1,UK,2025-07-16,False,1,1,1,1,1,BestBuy
+22,Motorola,Razr 40,567.03,5,Canada,2025-03-12,True,3,4,5,4,4,AliExpress
+53,Motorola,Razr 40,227.18,4,India,2024-05-06,True,4,4,3,4,4,Amazon
+25,OnePlus,OnePlus Nord 3,395.08,4,Canada,2023-03-12,False,4,4,3,3,3,Amazon
+27,Apple,iPhone 15 Pro,997.61,3,USA,2023-06-27,True,2,4,3,3,4,eBay
+27,Google,Pixel 8,506.5,2,Germany,2024-06-05,False,1,3,3,1,1,AliExpress
+29,Motorola,Razr 40,673.77,3,Canada,2025-02-27,False,1,4,2,3,3,BestBuy
+25,Xiaomi,Poco X6,236.38,3,UAE,2025-09-15,True,3,1,1,2,2,BestBuy
+29,Apple,iPhone 13,1094.1,3,Canada,2024-04-02,True,4,3,3,3,1,Amazon
+30,Samsung,Galaxy S24,1369.88,3,India,2023-06-24,True,3,3,3,5,3,BestBuy
+39,Realme,Realme Narzo 70,298.0,1,Canada,2023-12-05,True,1,1,1,1,2,AliExpress
+33,Google,Pixel 7a,1084.64,1,Canada,2023-04-05,True,2,1,1,1,1,Amazon
+25,Realme,Realme Narzo 70,571.75,2,Australia,2025-05-25,True,1,3,1,3,1,Amazon
+45,Realme,Realme 12 Pro,543.18,1,India,2023-06-29,False,1,1,1,1,1,Amazon
+45,Samsung,Galaxy A55,1071.57,4,Canada,2022-10-22,True,4,5,5,4,2,Flipkart
+40,OnePlus,OnePlus Nord 3,438.64,4,Canada,2024-05-07,False,2,2,1,3,4,AliExpress
+34,Apple,iPhone 14,906.6,4,India,2023-10-31,True,5,2,3,3,2,eBay
+21,Xiaomi,Redmi Note 13,220.43,4,Brazil,2024-11-14,True,3,2,3,4,1,eBay
+27,OnePlus,OnePlus Nord 3,917.83,1,Germany,2023-05-05,True,1,1,1,1,1,BestBuy
+38,Samsung,Galaxy S24,1147.47,2,India,2023-12-07,True,1,2,2,1,2,eBay
+19,Google,Pixel 6,512.04,3,UK,2023-09-16,False,4,3,2,4,3,Amazon
+18,Google,Pixel 8,887.55,2,Canada,2024-02-18,False,2,1,1,1,1,AliExpress
+29,Samsung,Galaxy S24,924.51,4,USA,2025-01-03,False,4,4,3,3,4,Flipkart
+25,Realme,Realme Narzo 70,358.68,4,Canada,2022-11-23,True,3,2,4,2,4,BestBuy
+37,Xiaomi,Mi 13 Pro,267.21,4,USA,2023-02-09,True,5,4,3,5,2,AliExpress
+28,Apple,iPhone 14,1292.9,2,Canada,2022-12-09,True,2,1,2,1,1,BestBuy
+43,Apple,iPhone 13,1401.76,4,Australia,2025-08-26,True,3,1,5,3,2,AliExpress
+36,Realme,Realme Narzo 70,238.49,3,India,2023-05-15,False,5,3,3,2,2,Amazon
+38,Samsung,Galaxy Note 20,969.89,2,USA,2023-11-03,True,3,1,1,1,2,BestBuy
+31,OnePlus,OnePlus 11R,574.7,5,Canada,2023-03-21,True,5,4,2,5,5,BestBuy
+34,Google,Pixel 7a,917.99,1,Germany,2024-10-16,True,2,2,2,1,1,BestBuy
+55,Apple,iPhone 14,1436.67,1,Australia,2025-07-21,True,1,1,1,2,1,eBay
+30,Google,Pixel 6,700.1,5,Brazil,2024-04-01,True,3,3,4,5,4,Flipkart
+48,Google,Pixel 8,1048.91,3,Australia,2025-02-01,True,4,2,1,5,3,Amazon
+18,OnePlus,OnePlus Nord 3,473.95,5,India,2023-08-03,True,5,2,2,3,3,Amazon
+39,OnePlus,OnePlus 11R,366.5,4,Brazil,2023-02-16,False,5,4,2,3,4,Flipkart
+41,Motorola,Edge 50,633.36,1,UK,2025-07-31,True,1,1,1,1,1,BestBuy
+18,Motorola,Moto G Power,355.65,3,Canada,2023-07-07,True,3,1,4,1,4,Amazon
+36,Xiaomi,Redmi Note 13,211.23,5,UAE,2023-01-21,False,4,4,3,5,3,eBay
+32,OnePlus,OnePlus Nord 3,438.98,2,Canada,2024-09-27,True,2,3,3,1,1,eBay
+22,OnePlus,OnePlus Nord 3,458.08,3,USA,2025-03-03,True,2,1,2,1,2,eBay
+36,Realme,Realme Narzo 70,270.27,5,India,2024-01-25,True,3,4,4,3,5,BestBuy
+48,Apple,iPhone 14,1282.55,3,Brazil,2025-02-10,True,3,2,3,3,3,AliExpress
+31,Apple,iPhone 15 Pro,1460.19,3,Canada,2024-10-31,True,1,3,3,3,4,Amazon
+18,Google,Pixel 6,923.35,2,Canada,2024-12-18,True,1,3,1,2,2,BestBuy
+19,Google,Pixel 7a,857.76,4,USA,2025-09-04,True,5,3,4,4,2,BestBuy
+40,Xiaomi,Poco X6,635.05,4,Germany,2025-04-08,True,3,5,5,3,3,eBay
+18,Realme,Realme 12 Pro,300.64,5,Germany,2024-08-03,True,3,3,5,4,4,Flipkart
+24,Xiaomi,Poco X6,503.87,3,Australia,2023-12-01,True,2,2,2,4,4,Flipkart
+21,Google,Pixel 7a,822.18,2,UK,2023-10-27,True,2,1,2,2,3,AliExpress
+20,OnePlus,OnePlus 12,615.49,5,Canada,2024-10-01,False,4,4,5,3,1,Flipkart
+40,Apple,iPhone 14,1266.69,1,Canada,2024-10-02,True,2,2,1,1,1,AliExpress
+30,Samsung,Galaxy Z Flip,1217.97,1,UAE,2025-02-03,True,1,1,1,1,1,Amazon
+29,Motorola,Edge 50,656.62,3,Brazil,2023-05-15,False,3,3,3,2,3,AliExpress
+24,Xiaomi,Redmi Note 13,510.46,4,Canada,2024-05-18,True,3,1,4,5,2,eBay
+18,Realme,Realme Narzo 70,214.6,2,UAE,2024-02-03,False,2,2,1,3,1,eBay
+33,Motorola,Razr 40,790.39,4,UAE,2022-11-03,True,2,5,3,5,4,Flipkart
+29,Motorola,Razr 40,752.51,3,Germany,2023-03-31,True,4,2,4,2,1,BestBuy
+39,Xiaomi,Redmi Note 13,490.99,3,Germany,2025-02-27,True,2,2,2,2,5,AliExpress
+29,Apple,iPhone 13,1084.41,4,UK,2023-09-14,True,2,5,4,3,4,Flipkart
+27,Apple,iPhone 15 Pro,726.56,3,Brazil,2025-07-03,True,4,3,2,3,4,Flipkart
+33,Motorola,Moto G Power,524.78,3,Brazil,2023-11-16,True,3,2,4,3,3,AliExpress
+24,Xiaomi,Mi 13 Pro,565.79,3,India,2023-12-25,True,3,4,5,2,2,eBay
+40,Google,Pixel 6,518.39,5,Canada,2023-12-02,True,4,5,5,3,4,eBay
+24,Apple,iPhone 15 Pro,1280.21,3,Australia,2025-03-11,False,3,3,3,1,4,Flipkart
+29,Google,Pixel 6,1082.84,5,India,2025-09-29,True,5,5,4,5,2,eBay
+33,Samsung,Galaxy Z Flip,1056.74,4,UK,2024-05-17,True,3,4,4,2,4,Flipkart
+26,Xiaomi,Mi 13 Pro,218.34,2,Australia,2024-02-12,True,4,2,2,3,2,eBay
+30,OnePlus,OnePlus 12,525.34,5,UAE,2022-12-22,False,5,4,5,3,5,BestBuy
+36,Samsung,Galaxy S24,707.93,3,India,2025-08-23,True,1,2,4,2,3,Amazon
+41,Google,Pixel 8,1021.34,3,Canada,2024-07-14,True,3,1,4,1,3,AliExpress
+33,Samsung,Galaxy Z Flip,1377.17,3,Germany,2023-07-24,True,3,4,3,2,3,Amazon
+18,Motorola,Edge 50,526.69,3,Germany,2024-03-21,False,4,2,2,1,2,AliExpress
+39,Realme,Realme Narzo 70,440.19,3,Brazil,2023-06-26,True,2,1,5,1,1,Flipkart
+32,Apple,iPhone SE,856.62,5,USA,2024-10-22,True,5,4,4,4,3,eBay
+28,Realme,Realme Narzo 70,294.5,4,USA,2024-02-08,True,3,3,4,5,4,eBay
+31,Motorola,Moto G Power,530.14,4,USA,2025-08-12,True,5,4,3,4,4,eBay
+23,Realme,Realme 12 Pro,525.5,3,Brazil,2023-12-28,True,3,2,5,1,3,AliExpress
+32,Motorola,Moto G Power,585.18,1,UAE,2025-07-14,True,2,1,1,1,1,BestBuy
+35,Motorola,Edge 50,615.46,1,USA,2024-03-19,True,2,1,1,1,1,eBay
+18,Google,Pixel 6,541.65,4,Brazil,2023-07-26,True,4,4,2,4,5,BestBuy
+20,Samsung,Galaxy Z Flip,1357.63,3,Canada,2025-05-05,True,3,2,3,4,2,AliExpress
+31,Realme,Realme Narzo 70,596.84,2,India,2024-08-29,True,4,2,2,1,2,eBay
+22,Xiaomi,Poco X6,351.56,4,Canada,2025-04-04,True,3,4,4,3,2,Amazon
+35,Apple,iPhone SE,1353.96,4,Canada,2025-01-06,True,3,3,2,3,2,AliExpress
+26,OnePlus,OnePlus Nord 3,676.67,5,Australia,2025-08-28,True,4,5,5,3,4,eBay
+44,OnePlus,OnePlus Nord 3,752.73,2,Germany,2025-08-18,True,2,1,1,1,1,BestBuy
+19,Apple,iPhone 13,1199.12,4,Canada,2023-05-03,True,3,3,4,3,2,AliExpress
+33,Motorola,Razr 40,449.69,4,Germany,2025-08-22,True,2,4,3,4,4,BestBuy
+18,Samsung,Galaxy Note 20,724.68,2,India,2025-10-09,True,1,1,1,2,2,Amazon
+23,Google,Pixel 7a,652.8,3,UK,2024-06-01,False,3,3,4,4,3,AliExpress
+26,OnePlus,OnePlus Nord 3,682.94,2,UAE,2024-02-01,True,2,1,1,3,1,Amazon
+37,OnePlus,OnePlus Nord 3,463.17,5,USA,2023-09-13,True,5,4,3,5,4,AliExpress
+30,Realme,Realme 12 Pro,515.46,4,UK,2025-09-05,True,4,5,4,4,5,Flipkart
+31,Apple,iPhone 15 Pro,1045.66,4,Canada,2023-07-12,True,3,3,4,3,2,eBay
+29,OnePlus,OnePlus 11R,704.27,2,Brazil,2024-12-30,True,1,2,2,2,1,Amazon
+33,Motorola,Edge 50,378.53,3,Canada,2023-10-21,True,4,3,2,1,2,Flipkart
+24,Samsung,Galaxy S24,1133.07,2,UK,2023-08-27,True,1,2,3,1,1,AliExpress
+18,Xiaomi,Mi 13 Pro,638.33,1,India,2023-11-06,True,1,1,1,2,2,eBay
+24,Apple,iPhone 13,1195.67,3,Germany,2024-09-28,True,5,2,3,4,5,AliExpress
+39,Samsung,Galaxy A55,458.55,5,Germany,2025-10-07,True,5,5,3,4,4,BestBuy
+26,Google,Pixel 6,752.75,1,Germany,2023-06-08,True,1,2,1,2,1,BestBuy
+37,Realme,Realme Narzo 70,332.14,4,Germany,2023-04-05,True,2,4,5,3,3,AliExpress
+46,Apple,iPhone 15 Pro,1282.35,4,Australia,2025-10-07,True,3,3,4,3,4,Flipkart
+27,Realme,Realme 12 Pro,298.52,4,Germany,2023-04-28,True,3,3,3,5,3,Flipkart
+32,Xiaomi,Poco X6,405.55,4,UAE,2025-03-08,False,4,4,4,3,3,eBay
+33,Realme,Realme Narzo 70,417.44,4,USA,2025-05-30,True,3,3,3,3,4,BestBuy
+29,Realme,Realme 12 Pro,477.29,4,UK,2023-06-26,True,3,2,3,3,5,BestBuy
+22,Realme,Realme Narzo 70,518.69,3,India,2023-11-10,True,2,2,3,4,3,BestBuy
+30,Apple,iPhone 15 Pro,752.16,4,India,2023-12-22,True,4,3,3,5,4,Flipkart
+28,Google,Pixel 7a,880.75,3,UAE,2024-03-26,True,1,3,3,3,3,AliExpress
+32,Samsung,Galaxy Note 20,602.02,4,UAE,2023-10-16,True,4,3,2,3,4,AliExpress
+55,Motorola,Edge 50,297.34,5,UK,2024-07-27,True,5,5,5,4,5,Amazon
+20,Samsung,Galaxy S24,894.21,1,UAE,2023-09-08,True,1,1,1,1,1,BestBuy
+45,Google,Pixel 6,770.21,3,Germany,2025-04-16,False,3,2,3,2,2,Flipkart
+35,Xiaomi,Poco X6,287.44,2,UK,2024-06-03,False,1,2,1,2,3,AliExpress
+31,Realme,Realme 12 Pro,193.94,4,USA,2024-06-18,True,4,4,4,5,4,AliExpress
+28,OnePlus,OnePlus 12,597.26,1,Germany,2025-02-16,False,1,1,1,1,1,eBay
+24,Google,Pixel 7a,1077.69,3,Australia,2023-12-19,True,3,2,3,2,2,eBay
+18,Xiaomi,Mi 13 Pro,434.38,4,Canada,2025-09-11,True,4,5,3,4,4,eBay
+41,Apple,iPhone SE,1335.66,4,UAE,2023-05-08,False,3,4,4,4,4,Flipkart
+46,Xiaomi,Redmi Note 13,503.54,3,UK,2024-06-25,True,3,3,1,2,2,Amazon
+28,Motorola,Moto G Power,503.76,2,USA,2024-08-17,True,1,1,1,1,2,Flipkart
+40,Xiaomi,Poco X6,458.29,3,UK,2023-11-30,True,2,3,5,3,2,BestBuy
+40,OnePlus,OnePlus 11R,574.4,4,Brazil,2024-09-27,False,3,3,2,2,4,AliExpress
+46,Xiaomi,Mi 13 Pro,518.2,4,UAE,2024-08-06,True,4,3,3,1,3,Flipkart
+34,Realme,Realme Narzo 70,213.68,4,Canada,2025-02-05,False,2,5,3,4,4,Amazon
+29,Xiaomi,Redmi Note 13,466.98,4,Germany,2023-10-05,True,3,3,2,3,4,Amazon
+19,OnePlus,OnePlus Nord 3,629.46,2,Australia,2022-12-09,True,1,3,2,2,1,eBay
+19,Google,Pixel 6,923.35,2,UK,2025-06-13,True,1,1,1,1,2,eBay
+27,Google,Pixel 6,887.49,2,Canada,2025-03-16,True,1,1,2,3,1,eBay
+35,Realme,Realme Narzo 70,383.95,4,UAE,2024-05-17,False,4,3,3,3,3,eBay
+27,OnePlus,OnePlus 11R,841.54,4,UK,2023-04-17,False,4,3,5,4,3,AliExpress
+27,OnePlus,OnePlus 11R,702.11,3,Brazil,2025-04-07,False,4,1,2,1,2,Flipkart
+53,Xiaomi,Mi 13 Pro,269.6,4,USA,2024-05-27,True,4,4,5,5,3,AliExpress
+32,OnePlus,OnePlus 11R,976.62,1,Germany,2023-02-17,True,2,1,1,1,1,AliExpress
+29,Motorola,Razr 40,477.61,2,India,2025-09-18,False,1,3,1,1,1,BestBuy
+35,Motorola,Edge 50,788.44,5,Australia,2022-12-24,True,5,5,5,4,4,Flipkart
+26,Realme,Realme 12 Pro,443.17,1,India,2023-02-06,True,2,1,1,1,1,BestBuy
+24,Realme,Realme 12 Pro,582.13,3,USA,2024-11-21,True,3,3,3,3,2,Flipkart
+24,Samsung,Galaxy A55,807.54,4,Australia,2024-10-05,False,4,3,4,4,3,BestBuy
+22,Motorola,Moto G Power,441.72,4,Germany,2025-01-09,True,3,4,3,3,1,Amazon
+18,Samsung,Galaxy A55,1288.66,5,Brazil,2025-02-04,True,4,5,3,5,5,eBay
+24,Apple,iPhone SE,927.42,4,USA,2025-04-29,True,4,3,5,4,3,BestBuy
+21,Google,Pixel 7a,1003.6,5,Australia,2023-03-05,True,4,4,3,4,4,AliExpress
+44,Google,Pixel 7a,796.29,5,Canada,2025-03-25,False,5,5,5,5,5,BestBuy
+30,Realme,Realme Narzo 70,331.22,1,USA,2024-03-09,False,1,1,1,1,2,BestBuy
+36,Xiaomi,Redmi Note 13,436.14,1,USA,2024-04-02,True,1,1,1,1,1,BestBuy
+36,Realme,Realme Narzo 70,479.55,4,UK,2022-11-06,False,3,3,4,2,4,AliExpress
+27,Xiaomi,Mi 13 Pro,368.67,4,India,2024-07-14,True,3,1,3,5,4,Flipkart
+41,Motorola,Moto G Power,778.1,3,USA,2024-11-22,True,3,3,3,3,3,BestBuy
+18,Samsung,Galaxy S24,693.31,3,UAE,2024-07-11,True,3,3,1,3,3,AliExpress
+18,Apple,iPhone 14,752.56,4,Australia,2024-10-26,True,3,5,4,4,2,Flipkart
+45,Apple,iPhone 13,1348.9,2,Canada,2025-02-22,True,1,1,1,1,2,AliExpress
+50,Apple,iPhone SE,817.84,3,UK,2024-02-10,True,1,3,5,3,2,Amazon
+34,Realme,Realme 12 Pro,249.61,4,UK,2023-04-25,True,4,4,4,3,2,Flipkart
+30,Google,Pixel 7a,975.56,2,India,2024-11-12,True,1,2,3,1,2,eBay
+26,Google,Pixel 8,839.05,1,USA,2025-05-06,True,1,1,1,1,1,AliExpress
+27,Google,Pixel 8,757.22,5,UAE,2023-10-10,False,4,4,5,4,4,Amazon
+22,Realme,Realme Narzo 70,330.6,4,UAE,2023-05-06,False,3,2,4,4,3,eBay
+39,Xiaomi,Poco X6,490.04,3,USA,2025-10-09,True,3,2,4,2,2,Amazon
+18,OnePlus,OnePlus 11R,484.6,1,UK,2024-11-22,True,1,1,1,2,1,AliExpress
+18,Google,Pixel 6,522.54,5,Australia,2024-11-03,True,4,3,3,4,5,AliExpress
+24,Xiaomi,Redmi Note 13,385.47,2,USA,2024-11-02,True,3,3,2,2,1,Flipkart
+18,Xiaomi,Mi 13 Pro,590.32,3,UAE,2025-04-05,True,4,2,2,3,4,BestBuy
+36,Xiaomi,Mi 13 Pro,660.5,5,Germany,2025-03-14,True,5,5,4,4,3,eBay
+26,Apple,iPhone 14,1457.67,3,USA,2025-03-06,True,3,3,2,2,1,BestBuy
+32,Motorola,Edge 50,717.58,4,India,2024-06-03,True,5,3,3,2,2,eBay
+34,OnePlus,OnePlus 11R,788.11,3,Brazil,2025-04-23,True,1,1,1,4,2,BestBuy
+28,Apple,iPhone 13,1248.36,5,UK,2025-05-26,False,4,5,5,5,5,BestBuy
+29,Motorola,Razr 40,366.71,4,Australia,2025-06-19,True,4,3,3,3,4,eBay
+39,Motorola,Razr 40,489.82,5,India,2023-06-22,True,3,5,5,4,5,BestBuy
+18,Realme,Realme Narzo 70,186.35,2,Australia,2024-07-17,True,2,3,1,1,3,Flipkart
+35,Google,Pixel 6,592.9,2,Brazil,2022-12-11,True,2,2,1,3,3,Amazon
+29,Apple,iPhone 13,1166.34,4,Brazil,2024-01-04,True,5,3,4,2,3,BestBuy
+47,OnePlus,OnePlus 11R,820.24,4,Australia,2023-12-06,False,5,2,4,3,4,Flipkart
+21,Samsung,Galaxy S24,648.38,3,USA,2023-08-25,True,2,2,3,4,2,eBay
+40,Google,Pixel 7a,722.67,2,Brazil,2023-10-06,True,4,1,1,2,2,Amazon
+22,OnePlus,OnePlus Nord 3,808.55,5,USA,2023-02-09,True,4,5,4,4,5,BestBuy
+18,Apple,iPhone 13,1311.55,2,Brazil,2024-02-11,True,2,1,1,2,2,BestBuy
+35,Samsung,Galaxy A55,649.96,2,Germany,2024-10-19,True,3,1,1,3,1,eBay
+39,Realme,Realme Narzo 70,261.42,1,UK,2024-12-07,True,1,1,1,3,1,Flipkart
+27,Google,Pixel 6,607.55,2,Australia,2024-08-23,False,2,2,1,2,1,Amazon
+18,Xiaomi,Redmi Note 13,311.18,3,UAE,2023-10-12,True,3,2,2,2,2,AliExpress
+39,Xiaomi,Poco X6,450.06,4,Brazil,2025-08-31,True,2,4,3,4,3,BestBuy
+56,Samsung,Galaxy Z Flip,819.27,4,Australia,2023-07-21,False,2,5,4,4,5,Flipkart
+29,Xiaomi,Poco X6,627.49,1,Brazil,2024-09-07,True,2,1,1,1,1,BestBuy
+42,Realme,Realme Narzo 70,452.29,2,Canada,2025-07-04,True,1,1,2,1,1,Amazon
+18,Google,Pixel 6,933.64,3,Canada,2024-07-17,True,2,2,3,3,2,Flipkart
+44,Samsung,Galaxy S24,540.32,3,UK,2023-06-28,True,3,2,2,3,3,Flipkart
+39,Motorola,Razr 40,293.89,3,USA,2024-07-05,True,2,1,2,2,3,AliExpress
+41,Motorola,Razr 40,429.68,1,UAE,2024-02-22,False,1,1,1,1,1,BestBuy
+18,Samsung,Galaxy Z Flip,590.93,3,USA,2024-12-29,True,3,1,3,3,2,BestBuy
+25,Google,Pixel 8,919.37,4,Australia,2024-10-08,True,3,3,4,3,4,eBay
+36,Apple,iPhone 14,753.8,5,Australia,2024-12-04,True,3,4,4,4,5,Amazon
+33,Google,Pixel 6,958.61,4,Brazil,2023-01-10,True,5,5,5,4,5,Amazon
+18,Xiaomi,Poco X6,314.44,3,Canada,2024-09-01,True,3,3,2,3,4,Flipkart
+40,Apple,iPhone 15 Pro,1100.29,2,USA,2025-06-26,True,3,1,1,3,3,Flipkart
+33,Apple,iPhone 13,1064.14,2,UAE,2025-02-23,True,3,2,2,2,2,Flipkart
+31,OnePlus,OnePlus Nord 3,722.19,4,Germany,2023-03-15,True,4,2,5,3,3,AliExpress
+30,Apple,iPhone SE,1342.11,2,USA,2023-04-22,True,3,1,1,1,2,eBay
+23,OnePlus,OnePlus Nord 3,600.64,4,UK,2024-01-18,True,3,2,3,2,3,Flipkart
+31,OnePlus,OnePlus Nord 3,516.7,4,Brazil,2024-11-09,True,4,3,3,3,3,eBay
+29,Realme,Realme Narzo 70,240.51,2,UK,2023-06-03,True,1,1,1,2,1,eBay
+46,Google,Pixel 7a,751.16,4,India,2023-05-22,True,5,4,3,4,5,Flipkart
+27,OnePlus,OnePlus Nord 3,894.85,4,Canada,2024-07-27,True,5,3,2,3,4,BestBuy
+38,Motorola,Edge 50,586.85,2,India,2022-10-25,True,1,2,1,2,1,Flipkart
+22,Samsung,Galaxy A55,774.55,2,UK,2025-08-12,True,1,3,2,1,2,Flipkart
+33,Xiaomi,Poco X6,637.04,4,Germany,2024-04-10,True,5,4,3,2,3,BestBuy
+29,Motorola,Moto G Power,324.52,4,Canada,2024-03-04,True,4,5,3,3,2,BestBuy
+32,Motorola,Moto G Power,322.67,5,Brazil,2024-06-07,False,5,5,4,5,5,Flipkart
+32,Motorola,Moto G Power,469.42,4,India,2024-02-28,True,3,3,3,5,3,Amazon
+28,Realme,Realme 12 Pro,417.63,1,Germany,2025-08-18,True,2,1,1,1,1,AliExpress
+21,Samsung,Galaxy Z Flip,717.55,2,USA,2022-12-18,False,2,2,3,1,1,Amazon
+28,Xiaomi,Redmi Note 13,371.69,2,Brazil,2024-03-20,True,2,1,2,1,1,Amazon
+36,OnePlus,OnePlus 12,386.14,3,India,2025-01-16,False,1,1,1,2,3,BestBuy
+47,Motorola,Edge 50,405.26,4,UK,2024-07-19,False,3,2,4,2,2,eBay
+18,Realme,Realme 12 Pro,455.95,1,UAE,2023-12-07,False,1,1,1,1,3,Amazon
+23,OnePlus,OnePlus 12,987.37,4,UK,2024-03-15,True,4,5,2,4,3,BestBuy
+35,Samsung,Galaxy Note 20,1092.01,4,USA,2024-02-25,True,2,4,2,5,3,AliExpress
+29,Xiaomi,Redmi Note 13,242.34,5,USA,2025-02-08,True,4,3,5,5,4,AliExpress
+34,Samsung,Galaxy A55,875.6,2,Germany,2023-10-21,True,1,2,2,1,2,Flipkart
+26,Google,Pixel 7a,712.8,3,UK,2023-10-10,False,3,4,1,2,2,Amazon
+33,Google,Pixel 6,737.16,3,India,2025-07-02,True,2,2,2,1,3,eBay
+35,OnePlus,OnePlus Nord 3,790.33,5,India,2025-10-04,True,5,4,5,5,3,Amazon
+29,Motorola,Razr 40,223.56,3,Australia,2023-01-17,True,3,2,4,4,3,BestBuy
+33,Motorola,Razr 40,562.12,2,UK,2025-01-24,True,1,2,2,1,1,Flipkart
+28,Motorola,Edge 50,654.37,1,USA,2023-07-20,True,1,2,2,1,1,Amazon
+24,Motorola,Edge 50,700.97,1,India,2024-12-03,True,1,1,1,1,1,AliExpress
+30,Xiaomi,Mi 13 Pro,593.69,4,India,2025-07-08,True,3,4,3,2,4,Amazon
+36,Motorola,Razr 40,455.67,1,Australia,2024-10-13,True,1,1,1,1,1,eBay
+19,Xiaomi,Poco X6,446.27,3,UAE,2024-09-07,False,1,1,3,4,3,eBay
+31,Realme,Realme Narzo 70,331.65,4,Australia,2024-08-11,False,3,3,3,4,2,eBay
+39,Apple,iPhone 15 Pro,1237.91,2,UK,2024-06-10,True,2,1,1,1,3,Amazon
+41,OnePlus,OnePlus 11R,995.18,4,Germany,2025-04-01,True,5,4,3,2,2,eBay
+20,Samsung,Galaxy Z Flip,1179.52,5,Australia,2025-08-09,True,4,4,5,5,5,BestBuy
+37,Google,Pixel 7a,961.15,3,Germany,2025-09-21,True,4,3,3,2,2,eBay
+30,OnePlus,OnePlus 11R,403.04,5,UK,2024-01-09,False,4,5,2,4,4,eBay
+40,Apple,iPhone 13,755.52,3,USA,2023-09-27,True,2,3,3,2,3,AliExpress
+41,Apple,iPhone 13,917.56,3,UAE,2025-08-11,True,4,2,3,2,4,Amazon
+32,Google,Pixel 8,998.91,1,Australia,2025-06-22,True,2,1,1,1,1,Flipkart
+30,Apple,iPhone 14,1132.24,1,UK,2024-09-05,False,1,1,1,1,1,Amazon
+32,OnePlus,OnePlus Nord 3,411.73,4,UAE,2024-01-23,True,5,4,3,5,3,eBay
+40,Samsung,Galaxy S24,978.49,1,UK,2025-02-05,True,1,1,2,1,2,eBay
+33,Apple,iPhone SE,927.63,5,Australia,2023-12-19,False,4,4,5,4,4,Flipkart
+36,Realme,Realme 12 Pro,425.95,4,Australia,2024-11-08,True,2,5,3,3,2,Flipkart
+27,Motorola,Edge 50,621.04,3,Canada,2023-04-18,True,1,4,2,4,2,AliExpress
+29,OnePlus,OnePlus Nord 3,428.29,4,UK,2023-10-07,True,4,3,3,2,4,eBay
+39,Realme,Realme Narzo 70,348.3,4,Brazil,2024-05-12,True,5,2,5,3,4,BestBuy
+35,Realme,Realme 12 Pro,233.27,4,UAE,2023-05-01,True,3,5,5,4,5,AliExpress
+25,Realme,Realme 12 Pro,561.37,3,UK,2025-08-31,False,2,1,2,3,4,AliExpress
+35,Samsung,Galaxy Note 20,1340.88,4,UK,2024-05-21,False,3,3,3,5,4,Flipkart
+38,OnePlus,OnePlus 11R,988.64,4,Germany,2024-10-23,True,3,2,2,5,4,AliExpress
+18,OnePlus,OnePlus 12,883.32,1,Germany,2024-03-14,True,2,1,2,1,2,Flipkart
+49,Google,Pixel 6,863.05,5,UK,2025-07-05,False,5,5,3,5,4,AliExpress
+32,Apple,iPhone 14,1009.37,4,USA,2024-07-17,True,1,1,3,3,4,AliExpress
+40,Xiaomi,Poco X6,486.93,3,India,2022-12-18,True,3,1,2,3,2,BestBuy
+22,Xiaomi,Redmi Note 13,261.64,4,Brazil,2023-03-21,True,2,4,1,5,5,Amazon
+36,Samsung,Galaxy Z Flip,735.37,5,Brazil,2024-06-16,True,4,3,4,4,5,AliExpress
+30,Samsung,Galaxy Note 20,749.94,2,Australia,2025-02-07,True,2,1,1,2,1,BestBuy
+32,Google,Pixel 6,938.52,5,USA,2024-07-27,True,5,5,5,4,4,BestBuy
+24,Xiaomi,Redmi Note 13,266.5,3,UK,2025-06-04,True,1,2,5,1,1,eBay
+23,Motorola,Razr 40,645.36,5,Brazil,2025-09-28,False,3,5,5,5,5,AliExpress
+18,Realme,Realme Narzo 70,431.71,5,Canada,2024-05-07,False,4,5,5,4,3,eBay
+31,Xiaomi,Mi 13 Pro,648.29,5,UAE,2025-07-19,False,5,5,5,4,5,AliExpress
+18,Xiaomi,Redmi Note 13,353.21,3,Canada,2023-04-29,True,4,2,3,1,3,BestBuy
+41,Xiaomi,Poco X6,605.93,5,UAE,2023-09-16,False,4,5,5,5,5,eBay
+25,Samsung,Galaxy Note 20,1297.39,4,Australia,2024-03-23,True,3,4,5,2,4,Amazon
+27,Google,Pixel 6,969.13,2,Canada,2023-02-05,True,3,2,1,2,1,eBay
+35,Google,Pixel 7a,743.2,4,Germany,2024-03-15,True,3,3,4,4,4,Amazon
+18,Xiaomi,Mi 13 Pro,443.09,3,Australia,2023-12-26,True,3,3,3,2,3,Flipkart
+33,Google,Pixel 6,571.97,4,Brazil,2023-11-15,True,4,5,2,4,4,Flipkart
+28,Realme,Realme Narzo 70,546.68,4,UAE,2023-05-14,True,5,3,2,3,4,AliExpress
+20,Samsung,Galaxy Note 20,1238.85,3,Australia,2024-03-07,False,4,3,3,2,2,BestBuy
+37,Google,Pixel 7a,1076.85,1,UAE,2024-08-05,True,1,1,1,1,1,Amazon
+40,OnePlus,OnePlus Nord 3,573.66,4,USA,2024-05-06,True,3,5,5,3,3,Amazon
+21,Google,Pixel 7a,751.38,5,Germany,2023-10-01,True,2,5,5,4,4,AliExpress
+22,Xiaomi,Redmi Note 13,657.5,1,Brazil,2025-08-10,True,1,1,1,1,1,Amazon
+25,Samsung,Galaxy S24,1021.33,2,UAE,2023-01-24,True,1,3,3,1,3,Flipkart
+29,Xiaomi,Poco X6,589.02,4,UAE,2024-09-10,True,4,4,2,4,3,AliExpress
+40,OnePlus,OnePlus 11R,612.26,4,UAE,2023-02-01,True,2,3,4,2,3,Flipkart
+19,Xiaomi,Poco X6,676.7,3,Australia,2024-03-10,True,1,2,2,2,3,BestBuy
+43,Google,Pixel 7a,1045.66,4,Canada,2024-12-15,True,4,3,4,3,4,Flipkart
+34,OnePlus,OnePlus Nord 3,605.66,4,Canada,2025-08-04,True,3,3,3,5,4,AliExpress
+28,Motorola,Razr 40,426.42,4,Germany,2024-07-25,True,3,2,3,4,3,AliExpress
+32,Xiaomi,Mi 13 Pro,669.03,2,Australia,2023-03-18,True,2,1,1,1,3,Amazon
+26,OnePlus,OnePlus Nord 3,879.35,4,Germany,2025-08-20,True,3,2,5,5,3,AliExpress
+18,OnePlus,OnePlus 11R,924.39,5,Germany,2025-09-22,True,5,5,4,4,3,AliExpress
+27,Samsung,Galaxy A55,489.76,1,India,2023-03-03,True,1,1,1,2,1,Amazon
+19,Apple,iPhone 15 Pro,832.98,2,Australia,2023-05-12,True,1,1,3,2,2,Flipkart
+21,Apple,iPhone 13,905.65,5,Brazil,2025-03-12,True,4,5,5,4,4,BestBuy
+43,OnePlus,OnePlus Nord 3,866.06,1,India,2024-04-23,True,1,1,1,1,1,Amazon
+34,Samsung,Galaxy Z Flip,1148.96,3,UK,2025-05-11,True,3,4,2,2,2,Flipkart
+37,Realme,Realme Narzo 70,367.63,5,India,2025-04-06,True,3,5,5,5,4,Amazon
+24,OnePlus,OnePlus Nord 3,933.31,5,UAE,2023-04-08,False,3,5,5,4,5,Flipkart
+51,Motorola,Razr 40,299.3,2,UAE,2023-12-28,False,2,1,1,1,1,BestBuy
+31,Samsung,Galaxy Z Flip,1119.25,1,Germany,2025-05-25,True,1,1,3,2,1,BestBuy
+41,Google,Pixel 6,855.03,4,Canada,2023-07-29,False,5,3,5,1,4,AliExpress
+25,OnePlus,OnePlus 12,633.56,1,Brazil,2024-04-19,False,1,1,1,1,1,eBay
+21,OnePlus,OnePlus 12,709.33,2,India,2025-03-19,True,1,2,2,1,2,BestBuy
+23,OnePlus,OnePlus Nord 3,419.0,1,India,2025-07-01,True,2,1,1,1,2,Amazon
+46,Realme,Realme 12 Pro,196.77,4,UAE,2024-05-28,True,5,2,2,3,3,AliExpress
+39,Realme,Realme Narzo 70,371.37,3,USA,2024-03-08,True,3,2,2,2,3,Flipkart
+43,Samsung,Galaxy Z Flip,416.03,2,UK,2025-06-07,True,1,2,1,2,2,AliExpress
+27,Xiaomi,Poco X6,490.86,3,Canada,2024-08-10,True,3,3,2,3,2,Amazon
+35,Google,Pixel 7a,953.87,3,Australia,2023-04-16,True,1,2,2,1,2,AliExpress
+30,Google,Pixel 8,961.44,4,UK,2025-09-09,False,3,3,4,4,4,eBay
+42,Apple,iPhone 13,1450.54,3,UAE,2023-09-29,False,1,3,2,2,3,eBay
+32,Samsung,Galaxy Z Flip,1201.84,4,UAE,2024-02-02,True,5,3,5,2,5,BestBuy
+18,Realme,Realme 12 Pro,379.21,4,Brazil,2023-11-22,True,2,4,3,5,5,AliExpress
+26,Apple,iPhone 14,1253.38,2,Brazil,2022-11-03,True,1,2,2,2,2,Amazon
+22,Apple,iPhone 15 Pro,1473.36,4,India,2023-05-10,True,3,1,5,3,4,Flipkart
+18,Motorola,Razr 40,783.11,4,Brazil,2023-10-14,True,3,4,3,3,4,eBay
+29,Xiaomi,Redmi Note 13,669.96,3,UK,2024-04-24,True,3,4,2,3,2,AliExpress
+18,Xiaomi,Poco X6,210.92,2,UK,2022-12-26,True,1,3,1,2,1,BestBuy
+30,Xiaomi,Poco X6,507.53,4,Brazil,2023-02-19,False,4,2,3,2,4,Flipkart
+31,Xiaomi,Mi 13 Pro,699.4,3,UK,2024-07-11,False,2,1,1,3,2,Amazon
+30,Apple,iPhone 15 Pro,1348.55,1,India,2024-07-12,True,1,2,1,1,1,AliExpress
+29,Apple,iPhone 15 Pro,1481.97,4,India,2025-06-08,True,4,2,4,5,5,Flipkart
+29,Google,Pixel 8,708.18,4,India,2024-08-30,True,5,4,5,5,3,AliExpress
+29,OnePlus,OnePlus 11R,771.39,4,Australia,2025-01-12,False,5,4,4,2,4,AliExpress
+22,Samsung,Galaxy Z Flip,1267.06,5,Germany,2024-04-01,True,3,3,4,5,5,AliExpress
+18,Realme,Realme 12 Pro,342.24,4,Brazil,2023-07-10,True,2,3,2,1,4,BestBuy
+45,Realme,Realme Narzo 70,464.29,4,Australia,2023-08-19,True,4,4,3,2,3,eBay
+31,Samsung,Galaxy Z Flip,747.82,2,Canada,2025-07-20,False,1,1,1,1,1,Flipkart
+28,Motorola,Moto G Power,680.08,5,India,2023-06-06,False,4,5,3,5,5,AliExpress
+20,Google,Pixel 8,920.94,3,Brazil,2025-05-14,True,4,3,3,2,2,Amazon
+27,Xiaomi,Mi 13 Pro,575.9,1,USA,2025-06-23,False,1,1,1,1,1,Amazon
+24,OnePlus,OnePlus Nord 3,501.36,3,India,2025-09-14,False,1,3,2,1,3,AliExpress
+48,Realme,Realme 12 Pro,450.44,2,UAE,2025-06-18,True,2,3,1,2,1,Amazon
+31,Samsung,Galaxy A55,835.01,3,USA,2024-09-04,True,3,3,1,5,3,Flipkart
+25,Xiaomi,Redmi Note 13,224.65,3,Australia,2023-12-22,True,2,3,2,4,3,BestBuy
+28,OnePlus,OnePlus Nord 3,998.49,4,Australia,2024-10-08,True,4,4,5,5,4,eBay
+23,Motorola,Moto G Power,695.83,2,Canada,2023-02-18,True,1,1,1,2,2,AliExpress
+26,Motorola,Edge 50,783.54,2,UK,2024-12-17,True,3,3,1,2,1,AliExpress
+39,Google,Pixel 6,775.58,4,Brazil,2025-03-01,True,4,3,2,4,2,Flipkart
+18,Xiaomi,Poco X6,621.86,4,Canada,2025-03-28,True,4,3,2,4,3,eBay
+24,Realme,Realme Narzo 70,200.58,2,UAE,2023-06-13,True,2,3,1,2,3,Flipkart
+21,Samsung,Galaxy Z Flip,752.48,4,UK,2024-04-07,True,2,4,5,5,4,Amazon
+30,Motorola,Razr 40,388.5,2,India,2022-12-21,True,1,2,1,1,1,Flipkart
+30,Apple,iPhone 13,815.39,3,India,2025-01-13,True,3,2,2,2,3,Amazon
+19,Google,Pixel 6,743.28,3,UAE,2024-01-04,True,1,3,1,3,2,AliExpress
+29,Xiaomi,Redmi Note 13,528.28,2,India,2025-09-10,True,1,3,1,1,1,BestBuy
+25,Apple,iPhone 15 Pro,804.26,2,UK,2025-07-23,True,3,2,4,3,3,Flipkart
+32,Samsung,Galaxy Note 20,855.57,2,Australia,2024-06-13,True,3,3,1,2,1,eBay
+33,Xiaomi,Poco X6,418.88,4,Canada,2025-05-15,True,4,3,3,4,3,Amazon
+26,Realme,Realme 12 Pro,337.63,3,USA,2023-05-29,True,3,1,4,1,2,eBay
+30,Apple,iPhone 14,1230.29,2,UK,2024-06-21,False,2,1,2,1,1,BestBuy
+27,Google,Pixel 8,663.03,1,India,2025-03-08,False,1,2,1,1,1,AliExpress
+43,Xiaomi,Mi 13 Pro,565.94,3,India,2025-08-27,False,1,2,2,3,3,AliExpress
+23,Realme,Realme 12 Pro,240.61,3,UK,2025-08-28,False,2,4,1,3,2,AliExpress
+41,Samsung,Galaxy Z Flip,419.97,3,USA,2023-07-29,True,1,2,2,2,4,AliExpress
+34,Motorola,Moto G Power,326.46,5,Australia,2023-08-16,True,3,4,5,5,4,Amazon
+47,Google,Pixel 6,1050.05,1,Australia,2023-03-28,True,1,1,3,1,1,Amazon
+51,OnePlus,OnePlus 11R,968.97,5,Brazil,2025-01-16,True,4,4,5,4,5,eBay
+36,Xiaomi,Redmi Note 13,458.64,4,Australia,2023-05-13,True,2,4,2,4,3,AliExpress
+41,Realme,Realme Narzo 70,594.97,5,USA,2025-10-02,True,4,4,4,3,3,Amazon
+34,Apple,iPhone SE,1360.35,3,UK,2024-05-09,True,2,2,3,1,3,BestBuy
+35,OnePlus,OnePlus 12,958.72,1,USA,2024-01-07,True,1,1,1,1,3,BestBuy
+37,Apple,iPhone 13,1468.29,5,USA,2023-10-28,True,5,5,5,5,4,AliExpress
+20,Google,Pixel 7a,959.09,4,USA,2023-08-19,True,4,3,2,4,4,Amazon
+31,Google,Pixel 6,772.97,3,Australia,2024-10-08,True,1,2,3,4,2,eBay
+32,Motorola,Edge 50,254.43,4,Canada,2024-08-02,True,2,5,3,4,2,Flipkart
+40,Samsung,Galaxy Note 20,827.54,5,Germany,2023-05-24,True,5,5,4,5,5,Flipkart
+34,Xiaomi,Mi 13 Pro,366.65,3,Brazil,2024-11-06,True,2,4,2,2,2,BestBuy
+18,OnePlus,OnePlus 12,560.04,4,UAE,2024-12-31,True,4,4,3,2,3,Flipkart
+18,OnePlus,OnePlus 12,622.31,3,Brazil,2023-06-28,True,3,2,3,2,4,BestBuy
+36,Xiaomi,Mi 13 Pro,289.26,3,Brazil,2023-06-07,True,2,1,3,4,4,AliExpress
+36,Realme,Realme 12 Pro,181.65,2,UAE,2024-09-21,False,1,2,1,1,3,BestBuy
+36,OnePlus,OnePlus 11R,361.72,3,UAE,2024-06-28,True,2,4,3,1,2,BestBuy
+36,Motorola,Moto G Power,492.42,3,Australia,2024-05-26,True,2,3,2,3,2,AliExpress
+18,Samsung,Galaxy S24,772.31,4,UAE,2025-07-27,True,3,3,4,4,5,Amazon
+39,Motorola,Moto G Power,556.1,3,UAE,2024-10-24,True,3,4,2,3,3,Flipkart
+21,Realme,Realme Narzo 70,566.42,2,Brazil,2025-06-03,False,1,1,1,1,1,eBay
+18,Google,Pixel 7a,981.9,3,Brazil,2023-11-23,True,3,2,2,3,2,BestBuy
+34,Realme,Realme 12 Pro,253.29,4,USA,2025-05-24,True,5,4,4,4,3,AliExpress
+18,Apple,iPhone 15 Pro,1071.05,5,Australia,2024-02-01,True,5,5,4,5,5,BestBuy
+52,Samsung,Galaxy A55,1328.37,5,UAE,2025-06-15,True,5,3,5,5,4,AliExpress
+35,Realme,Realme 12 Pro,544.44,4,Australia,2025-05-06,True,3,2,3,4,3,eBay
+43,Apple,iPhone 14,1000.95,4,UK,2025-04-02,True,4,4,1,2,4,Flipkart
+36,Google,Pixel 7a,870.86,2,Australia,2025-06-03,True,1,2,1,1,2,eBay
+37,OnePlus,OnePlus 12,649.46,5,Germany,2024-07-30,True,3,5,5,4,4,BestBuy
+31,Realme,Realme 12 Pro,397.65,5,UK,2025-01-12,True,5,5,5,4,4,BestBuy
+34,Google,Pixel 7a,598.56,4,UAE,2024-12-18,True,4,4,3,4,4,Flipkart
+33,Realme,Realme Narzo 70,373.04,4,Brazil,2024-10-21,True,4,2,3,3,4,Flipkart
+37,Xiaomi,Poco X6,420.3,2,Brazil,2023-11-20,True,2,2,1,1,1,Flipkart
+25,OnePlus,OnePlus 11R,578.95,1,USA,2023-10-31,True,1,1,1,1,1,AliExpress
+22,Samsung,Galaxy Note 20,662.27,4,Australia,2024-03-21,True,4,5,4,5,4,eBay
+25,Google,Pixel 6,817.72,4,Australia,2025-07-16,True,4,4,3,3,5,AliExpress
+38,Apple,iPhone SE,732.87,4,Australia,2025-10-06,False,2,3,4,5,4,BestBuy
+18,Google,Pixel 6,855.5,4,USA,2024-10-01,True,3,4,5,3,2,BestBuy
+23,Apple,iPhone 13,720.67,5,Australia,2022-12-26,True,5,4,4,5,5,Flipkart
+23,Google,Pixel 7a,1007.2,2,Brazil,2025-02-11,True,1,2,3,1,2,Flipkart
+37,Google,Pixel 8,545.25,4,UAE,2024-01-09,True,4,5,3,4,3,eBay
+23,Google,Pixel 8,801.67,2,Australia,2024-03-20,True,4,2,1,3,1,eBay
+34,Google,Pixel 6,752.15,2,UAE,2024-07-04,True,2,1,1,2,2,eBay
+29,Xiaomi,Redmi Note 13,534.58,3,USA,2023-08-08,True,3,2,1,2,4,Flipkart
+53,OnePlus,OnePlus 12,948.49,2,Germany,2023-02-27,True,2,3,1,1,2,eBay
+26,Google,Pixel 6,822.12,2,UAE,2023-07-29,True,1,2,1,2,2,BestBuy
+43,Motorola,Razr 40,443.82,2,Australia,2025-08-13,True,2,2,1,2,3,eBay
+21,Google,Pixel 8,1044.12,2,Brazil,2025-05-15,False,2,2,2,1,1,Flipkart
+24,OnePlus,OnePlus 12,912.25,3,UAE,2024-09-15,False,2,1,2,2,2,Amazon
+21,Xiaomi,Redmi Note 13,572.22,4,Canada,2024-08-27,False,3,4,4,4,4,AliExpress
+22,Realme,Realme Narzo 70,336.52,3,UK,2023-02-15,True,3,2,3,4,3,Flipkart
+35,Motorola,Edge 50,381.66,5,Australia,2025-09-11,True,5,4,5,5,4,Flipkart
+21,OnePlus,OnePlus 11R,887.93,4,Germany,2025-09-09,False,4,3,3,2,3,AliExpress
+32,Realme,Realme 12 Pro,280.01,2,UK,2023-10-23,False,2,1,1,2,2,Flipkart
+32,Realme,Realme 12 Pro,180.6,3,Canada,2025-03-21,False,4,2,2,2,2,eBay
+18,Xiaomi,Redmi Note 13,635.01,2,Germany,2025-09-10,True,2,1,2,1,1,Amazon
+31,Xiaomi,Poco X6,564.62,1,Germany,2024-09-10,False,2,1,1,1,1,BestBuy
+20,Google,Pixel 8,1076.97,4,USA,2024-07-01,False,3,2,5,3,3,AliExpress
+19,Xiaomi,Redmi Note 13,206.41,4,Brazil,2022-12-01,True,3,4,4,5,1,BestBuy
+28,OnePlus,OnePlus 11R,488.8,3,UK,2025-03-12,True,3,2,2,1,1,Amazon
+26,Apple,iPhone 14,768.33,2,UAE,2023-09-20,False,1,4,1,3,1,Flipkart
+21,Xiaomi,Mi 13 Pro,654.5,2,India,2023-04-30,False,1,1,2,1,2,Flipkart
+27,Realme,Realme Narzo 70,440.4,4,UK,2024-09-12,True,5,3,3,3,4,BestBuy
+37,Apple,iPhone SE,986.58,2,UK,2024-03-01,True,1,1,1,1,1,Flipkart
+23,Xiaomi,Poco X6,408.04,2,USA,2024-01-16,True,1,1,1,2,1,Amazon
+31,Samsung,Galaxy A55,610.28,2,UAE,2025-10-13,True,3,1,2,3,1,Amazon
+40,Motorola,Moto G Power,768.57,4,UK,2024-12-20,True,3,2,3,4,4,Amazon
+18,Realme,Realme 12 Pro,276.04,1,USA,2023-10-24,False,1,1,2,2,1,Flipkart
+44,Xiaomi,Redmi Note 13,263.23,2,UK,2025-03-29,True,1,1,1,1,2,Flipkart
+18,Xiaomi,Mi 13 Pro,574.34,2,Canada,2025-05-29,True,1,2,1,1,1,eBay
+34,Motorola,Edge 50,572.9,4,USA,2024-11-03,True,3,3,5,4,1,AliExpress
+23,Realme,Realme Narzo 70,281.32,5,Australia,2023-02-13,True,4,4,5,5,4,Flipkart
+34,OnePlus,OnePlus 11R,989.81,4,USA,2024-10-14,True,3,4,2,2,5,Amazon
+18,Motorola,Razr 40,759.59,4,Germany,2025-02-24,True,4,5,3,4,2,BestBuy
+18,Realme,Realme 12 Pro,432.4,4,Canada,2024-08-24,True,3,3,2,5,2,eBay
+42,Realme,Realme 12 Pro,447.71,2,India,2023-06-16,True,1,3,4,1,1,AliExpress
+22,Xiaomi,Mi 13 Pro,245.47,2,UK,2023-10-07,True,2,3,1,2,1,Amazon
+36,Apple,iPhone SE,861.12,1,Canada,2023-02-21,False,1,1,2,1,1,eBay
+31,Google,Pixel 7a,1044.85,2,Brazil,2025-02-23,True,1,2,2,2,1,AliExpress
+31,Google,Pixel 6,666.89,4,UK,2023-03-16,True,5,3,3,2,4,AliExpress
+31,Samsung,Galaxy A55,1174.67,4,Australia,2023-06-18,True,4,3,4,5,2,eBay
+45,Realme,Realme 12 Pro,312.06,2,India,2022-12-05,False,3,2,1,2,1,Amazon
+43,Xiaomi,Poco X6,441.51,2,India,2025-07-29,True,1,1,1,2,1,Flipkart
+43,Realme,Realme 12 Pro,507.64,1,UK,2025-07-10,True,3,1,1,3,1,BestBuy
+28,Samsung,Galaxy Note 20,1166.16,2,UK,2025-02-15,True,2,2,1,1,1,Amazon
+18,OnePlus,OnePlus Nord 3,646.61,4,Germany,2024-11-10,True,4,2,5,4,3,AliExpress
+18,Realme,Realme 12 Pro,365.81,3,UAE,2024-09-25,True,3,5,2,3,3,AliExpress
+31,Samsung,Galaxy Note 20,447.06,2,UK,2024-09-03,False,2,2,1,2,1,Amazon
+18,Samsung,Galaxy S24,443.88,3,India,2023-09-03,True,2,3,1,2,1,BestBuy
+26,Xiaomi,Redmi Note 13,681.96,2,UK,2024-03-01,False,1,2,2,1,3,eBay
+30,Samsung,Galaxy Note 20,540.5,4,Canada,2023-05-13,True,2,2,4,3,4,Amazon
+27,Google,Pixel 7a,795.67,2,USA,2023-11-01,True,1,2,1,1,2,AliExpress
+22,Apple,iPhone 15 Pro,990.07,3,USA,2023-03-21,True,4,1,5,2,3,BestBuy
+32,OnePlus,OnePlus 12,722.77,2,UAE,2024-08-01,True,2,1,2,2,3,AliExpress
+18,Motorola,Moto G Power,225.32,3,Canada,2024-03-13,True,3,3,3,4,1,eBay
+32,Motorola,Edge 50,579.96,3,Canada,2023-06-26,False,3,2,4,1,2,Amazon
+48,Samsung,Galaxy Note 20,1375.87,3,India,2024-12-04,True,2,1,3,3,3,eBay
+18,Motorola,Razr 40,442.71,5,Germany,2023-03-10,True,3,5,3,4,4,Flipkart
+20,Xiaomi,Mi 13 Pro,557.06,5,India,2023-10-30,True,5,4,2,4,4,Flipkart
+32,Motorola,Razr 40,326.22,4,Brazil,2023-01-08,False,3,3,4,3,2,Amazon
+39,Google,Pixel 8,762.29,5,UK,2025-08-31,True,5,3,4,4,3,Amazon
+33,Xiaomi,Poco X6,367.07,1,UK,2023-04-06,True,3,1,1,1,1,BestBuy
+28,Motorola,Moto G Power,776.85,2,Australia,2024-07-09,True,2,1,1,3,2,Amazon
+19,Samsung,Galaxy A55,472.57,2,USA,2023-08-20,True,3,2,2,2,1,eBay
+24,OnePlus,OnePlus Nord 3,423.36,2,USA,2024-09-20,False,2,2,1,1,1,Flipkart
+37,Xiaomi,Mi 13 Pro,506.34,4,UAE,2025-09-12,True,3,3,3,3,5,BestBuy
+31,Motorola,Razr 40,436.21,4,India,2024-06-24,True,3,4,3,4,4,Flipkart
+37,OnePlus,OnePlus Nord 3,680.13,4,India,2023-06-03,False,3,4,4,5,3,Flipkart
+34,Apple,iPhone 15 Pro,834.88,2,UAE,2022-12-31,True,2,3,3,2,1,Amazon
+37,Xiaomi,Redmi Note 13,237.09,4,UK,2024-10-26,True,4,2,4,2,3,Flipkart
+27,Samsung,Galaxy A55,713.18,5,Brazil,2025-05-20,True,5,4,3,5,4,BestBuy
+46,Motorola,Edge 50,464.26,1,India,2023-07-01,False,1,1,1,1,1,eBay
+18,Motorola,Edge 50,470.01,4,USA,2025-05-01,True,3,4,3,2,4,eBay
+38,Apple,iPhone 13,758.6,2,Brazil,2022-11-16,True,2,3,4,1,2,eBay
+26,Samsung,Galaxy Note 20,1042.8,2,Canada,2025-04-15,True,2,2,3,2,3,Flipkart
+36,Apple,iPhone 13,742.75,3,Germany,2025-09-24,False,2,2,3,3,1,eBay
+36,Apple,iPhone 14,1404.88,3,Germany,2023-12-08,True,3,2,4,1,4,AliExpress
+45,Samsung,Galaxy S24,431.06,3,Brazil,2023-01-09,True,1,2,2,2,2,eBay
+37,OnePlus,OnePlus 11R,836.36,2,Australia,2025-06-10,True,1,3,4,2,2,BestBuy
+40,Google,Pixel 8,862.25,3,India,2022-12-10,False,5,2,3,2,4,eBay
+35,Google,Pixel 7a,648.32,1,Canada,2024-09-06,True,1,1,1,1,1,Flipkart
+24,OnePlus,OnePlus 11R,533.65,4,India,2024-07-24,True,5,4,3,2,5,Flipkart
+29,Samsung,Galaxy A55,1279.2,4,Australia,2024-10-23,True,4,4,3,4,3,BestBuy
+21,Google,Pixel 6,1062.11,3,UK,2023-09-09,False,3,3,2,2,3,eBay
+28,Google,Pixel 7a,770.98,1,UK,2024-11-03,True,1,1,1,1,1,Flipkart
+45,Google,Pixel 8,773.4,2,India,2024-10-05,True,2,3,1,1,3,AliExpress
+39,Samsung,Galaxy A55,413.64,4,Australia,2025-09-13,True,4,3,2,2,2,Flipkart
+19,Google,Pixel 6,533.2,4,UK,2024-11-12,False,5,5,2,5,3,BestBuy
+18,Realme,Realme Narzo 70,525.51,4,USA,2023-10-06,True,3,2,3,5,4,Flipkart
+26,Realme,Realme Narzo 70,293.03,2,UAE,2025-10-21,True,1,1,1,2,1,AliExpress
+47,Realme,Realme Narzo 70,282.82,3,Canada,2024-04-15,True,1,2,3,3,2,BestBuy
+40,Samsung,Galaxy A55,1221.8,1,India,2025-03-30,False,1,1,3,1,1,AliExpress
+44,Apple,iPhone 13,1005.13,2,Australia,2024-04-10,True,2,1,2,1,2,Amazon
+19,Xiaomi,Redmi Note 13,639.44,4,Australia,2024-01-11,True,3,4,4,3,2,BestBuy
+27,Samsung,Galaxy S24,838.67,3,Australia,2025-08-06,True,4,3,3,1,3,Flipkart
+18,Realme,Realme 12 Pro,229.06,4,Australia,2025-02-04,True,4,5,2,4,3,Amazon
+28,Xiaomi,Mi 13 Pro,310.62,3,Brazil,2023-04-09,True,4,2,5,2,3,eBay
+18,OnePlus,OnePlus 11R,613.95,2,Brazil,2023-01-08,True,1,3,1,2,2,AliExpress
+31,Realme,Realme 12 Pro,293.98,1,UK,2023-10-18,True,1,1,1,1,1,Amazon
+38,OnePlus,OnePlus 12,502.41,5,Australia,2023-03-27,True,4,4,4,3,3,Flipkart
+26,Xiaomi,Redmi Note 13,443.03,5,USA,2023-06-24,True,4,5,4,5,5,AliExpress
+18,Xiaomi,Poco X6,652.66,4,India,2025-07-28,True,5,4,2,4,5,eBay
+18,Samsung,Galaxy S24,642.18,4,USA,2025-07-21,False,4,3,4,2,4,eBay
+35,Realme,Realme Narzo 70,233.31,1,Germany,2023-03-09,True,1,2,1,1,1,eBay
+18,Google,Pixel 6,572.16,3,UAE,2022-12-18,True,4,3,2,1,2,eBay
+21,Apple,iPhone SE,1454.42,3,UAE,2023-07-22,True,1,1,2,1,1,Flipkart
+35,Realme,Realme Narzo 70,467.93,4,USA,2024-11-29,True,3,3,5,4,2,eBay
+24,Xiaomi,Mi 13 Pro,247.38,4,Germany,2022-12-19,True,4,4,4,3,2,eBay
+26,OnePlus,OnePlus 12,725.18,3,UAE,2024-03-25,True,1,2,3,1,3,BestBuy
+39,Samsung,Galaxy Note 20,557.66,2,India,2024-11-27,True,4,2,1,1,2,BestBuy
+32,Motorola,Razr 40,530.79,4,Brazil,2023-12-19,True,3,2,4,5,3,eBay
+26,Motorola,Razr 40,626.1,2,Brazil,2023-07-01,False,3,1,2,1,3,eBay
+18,Google,Pixel 8,551.36,4,UAE,2022-11-12,True,5,5,4,3,3,Amazon
+38,Google,Pixel 6,738.85,4,UK,2023-08-18,True,5,4,3,3,4,Flipkart
+23,Samsung,Galaxy A55,1017.69,2,UK,2024-07-12,True,2,1,2,1,1,eBay
+45,Samsung,Galaxy A55,670.67,3,Germany,2024-07-05,True,3,2,3,3,1,AliExpress
+46,Xiaomi,Poco X6,612.65,4,Australia,2024-03-07,False,3,5,4,5,3,Amazon
+35,Motorola,Razr 40,480.65,2,Brazil,2024-06-08,True,1,1,3,2,1,AliExpress
+33,Google,Pixel 6,818.52,4,USA,2024-02-03,True,3,3,3,5,1,AliExpress
+45,OnePlus,OnePlus Nord 3,634.07,4,Germany,2024-05-02,True,2,3,4,2,4,eBay
+22,Apple,iPhone 13,1176.04,2,Germany,2024-02-10,True,2,2,2,1,4,eBay
+18,Apple,iPhone 15 Pro,893.2,3,Australia,2025-10-18,True,1,2,4,3,3,BestBuy
+22,OnePlus,OnePlus 12,434.72,3,Australia,2024-01-23,True,2,3,1,2,2,eBay
+32,Motorola,Razr 40,307.8,3,USA,2024-11-02,True,3,2,2,3,2,eBay
+28,Motorola,Moto G Power,585.7,5,Germany,2024-05-24,True,5,5,4,5,2,Flipkart
+27,Motorola,Moto G Power,332.08,3,UAE,2025-02-03,False,3,3,3,2,3,AliExpress
+31,Motorola,Edge 50,348.76,2,USA,2025-09-12,True,2,1,2,1,2,AliExpress
+31,Google,Pixel 8,781.19,2,UK,2025-10-19,False,1,1,1,1,2,Flipkart
+21,Apple,iPhone 15 Pro,1176.95,1,India,2023-01-25,True,1,2,1,1,2,eBay
+27,Google,Pixel 7a,1007.72,3,USA,2025-02-01,True,4,1,2,2,3,AliExpress
+21,Xiaomi,Redmi Note 13,593.67,5,UAE,2023-04-20,True,4,4,5,5,5,BestBuy
+47,Realme,Realme 12 Pro,564.13,3,Germany,2023-03-12,True,4,2,3,2,3,AliExpress
+19,Motorola,Edge 50,435.9,4,Canada,2023-05-14,True,3,3,4,3,3,eBay
+28,Google,Pixel 8,807.85,3,India,2025-03-08,True,3,4,1,3,5,AliExpress
+19,Motorola,Edge 50,470.93,4,Canada,2024-06-28,True,4,4,4,4,3,BestBuy
+30,Xiaomi,Mi 13 Pro,207.5,5,Australia,2023-02-12,True,5,4,5,4,5,BestBuy
+35,Realme,Realme Narzo 70,351.88,3,USA,2023-01-23,True,3,5,2,4,3,AliExpress
+24,Google,Pixel 7a,554.68,2,Germany,2022-12-10,True,1,1,1,3,3,BestBuy
+25,Realme,Realme Narzo 70,549.78,2,Germany,2023-05-20,True,1,4,1,3,2,AliExpress
+25,Motorola,Edge 50,498.59,4,India,2024-09-17,True,4,3,2,4,4,Flipkart
+48,Realme,Realme 12 Pro,273.64,3,UAE,2025-09-16,False,2,5,3,3,3,eBay
+30,Xiaomi,Poco X6,452.21,2,India,2023-07-26,False,2,2,2,1,2,Flipkart
+24,OnePlus,OnePlus 11R,553.61,2,Canada,2022-10-27,True,1,2,2,1,1,BestBuy
+18,Google,Pixel 7a,605.65,2,UK,2025-02-13,True,2,1,1,1,2,eBay
+18,Samsung,Galaxy Note 20,453.93,3,UK,2024-04-11,True,3,3,2,2,2,Flipkart
+50,Realme,Realme Narzo 70,386.59,4,Brazil,2023-04-15,True,4,4,3,3,3,BestBuy
+40,Xiaomi,Redmi Note 13,586.44,3,UAE,2022-11-15,True,1,1,5,4,2,Flipkart
+18,Google,Pixel 8,584.39,1,Brazil,2023-03-27,True,1,1,1,1,1,Flipkart
+27,Samsung,Galaxy A55,1167.86,5,Australia,2023-01-05,True,4,5,4,5,3,Flipkart
+18,Motorola,Edge 50,795.68,5,UAE,2025-02-06,True,3,3,4,3,5,Amazon
+41,Apple,iPhone 15 Pro,1436.16,3,Germany,2023-05-27,True,3,3,2,3,3,Flipkart
+26,Xiaomi,Redmi Note 13,544.91,4,UK,2025-04-03,True,4,3,4,5,4,eBay
+18,Xiaomi,Mi 13 Pro,409.0,3,Brazil,2023-06-01,True,4,2,2,1,2,BestBuy
+39,Apple,iPhone SE,955.72,2,Canada,2025-03-04,True,1,3,1,1,1,Flipkart
+28,Samsung,Galaxy Note 20,978.59,4,Germany,2025-03-03,True,4,4,4,4,5,AliExpress
+42,OnePlus,OnePlus 12,663.88,4,USA,2025-01-13,False,4,5,4,3,3,eBay
+40,Realme,Realme Narzo 70,275.52,4,Brazil,2024-01-30,False,5,3,4,3,4,eBay
+37,OnePlus,OnePlus 12,725.02,2,UK,2023-10-07,True,3,1,2,3,1,Flipkart
+45,Samsung,Galaxy S24,956.81,3,UK,2023-01-19,True,3,2,3,3,2,Amazon
+20,Xiaomi,Poco X6,414.8,3,Germany,2023-05-18,True,1,4,3,4,3,Amazon
+18,Realme,Realme 12 Pro,472.53,5,India,2023-09-02,True,5,4,3,3,4,eBay
+41,Apple,iPhone SE,1279.93,3,UAE,2024-05-20,True,3,1,5,2,2,Amazon
+31,OnePlus,OnePlus Nord 3,514.75,3,USA,2023-12-13,True,2,3,2,1,2,Flipkart
+25,Xiaomi,Redmi Note 13,374.12,3,USA,2023-02-12,True,4,2,2,3,2,eBay
+35,Samsung,Galaxy A55,430.02,3,Germany,2024-11-04,True,3,4,3,2,3,eBay
+43,OnePlus,OnePlus 12,949.62,1,India,2022-11-14,False,1,1,1,1,1,eBay
+37,OnePlus,OnePlus 12,831.51,3,India,2024-11-03,True,3,2,1,1,2,Amazon
+18,Motorola,Razr 40,439.42,2,UAE,2024-06-29,True,1,1,3,1,3,Amazon
+43,Realme,Realme 12 Pro,573.36,4,Germany,2024-06-04,False,4,5,3,3,3,BestBuy
+24,OnePlus,OnePlus Nord 3,649.67,5,India,2023-12-02,False,5,4,4,5,4,BestBuy
+53,OnePlus,OnePlus 11R,779.63,4,Australia,2024-10-20,True,3,2,3,4,4,Amazon
+29,Apple,iPhone 13,1097.72,3,UK,2024-07-26,False,4,4,3,2,4,AliExpress
+21,OnePlus,OnePlus 11R,526.09,2,USA,2022-11-16,True,1,2,1,1,2,eBay
+39,Xiaomi,Mi 13 Pro,538.07,3,Germany,2025-04-08,False,3,3,3,2,3,eBay
+49,Realme,Realme 12 Pro,571.8,4,USA,2023-10-14,False,4,4,5,3,3,Flipkart
+54,Apple,iPhone 15 Pro,1428.64,2,UAE,2025-08-03,True,2,1,1,2,1,eBay
+22,Motorola,Moto G Power,756.76,5,India,2025-07-14,False,5,5,4,5,3,Amazon
+19,Xiaomi,Mi 13 Pro,221.17,2,India,2024-04-21,True,1,3,1,1,1,Amazon
+19,Realme,Realme 12 Pro,520.5,4,Australia,2025-02-10,True,3,3,3,4,2,Flipkart
+31,Xiaomi,Mi 13 Pro,239.89,4,Brazil,2022-12-13,True,4,5,3,5,4,Flipkart
+46,Google,Pixel 7a,797.03,1,UAE,2023-01-05,True,1,1,1,1,1,BestBuy
+18,Samsung,Galaxy Note 20,749.86,3,Germany,2025-06-27,True,4,1,2,3,3,eBay
+23,Xiaomi,Redmi Note 13,671.15,3,USA,2024-12-15,False,1,3,3,2,4,eBay
+18,Apple,iPhone 15 Pro,1206.14,1,UAE,2025-06-05,False,1,2,1,1,1,Amazon
+35,Apple,iPhone 15 Pro,978.19,2,Brazil,2022-11-01,False,2,2,1,2,3,AliExpress
+31,Google,Pixel 6,670.91,5,Germany,2023-12-22,True,5,5,4,5,4,eBay
+36,OnePlus,OnePlus Nord 3,545.43,2,India,2025-10-10,True,1,1,1,2,2,AliExpress
+18,Google,Pixel 7a,504.86,3,Australia,2023-04-06,True,3,1,2,2,1,Flipkart
+22,Apple,iPhone SE,1303.15,4,Australia,2025-06-10,True,3,2,4,5,5,Amazon
+19,Samsung,Galaxy Z Flip,588.87,2,UK,2023-12-11,True,3,1,1,2,1,Flipkart
+18,Samsung,Galaxy S24,1370.57,2,Brazil,2024-07-13,False,1,4,1,1,1,Flipkart
+18,Realme,Realme Narzo 70,545.93,4,USA,2024-01-30,False,5,3,4,4,3,AliExpress
+24,Apple,iPhone 15 Pro,1434.55,1,UAE,2025-07-27,False,1,1,1,2,1,Amazon
+18,Google,Pixel 6,611.79,4,India,2024-06-02,False,3,3,4,2,3,eBay
+18,Google,Pixel 8,778.21,1,UK,2025-10-17,True,1,1,1,1,1,AliExpress
+34,Google,Pixel 7a,693.4,3,Brazil,2024-08-26,False,2,2,4,2,1,Flipkart
+18,OnePlus,OnePlus Nord 3,735.55,2,Australia,2023-03-19,False,1,1,1,1,1,Flipkart
+33,Xiaomi,Poco X6,452.38,3,Germany,2025-10-01,True,3,2,1,3,4,AliExpress
+18,Realme,Realme 12 Pro,205.83,3,Canada,2023-02-14,True,1,3,3,3,1,Flipkart
+44,Realme,Realme 12 Pro,350.76,4,Australia,2025-08-09,True,4,3,2,3,3,AliExpress
+31,Google,Pixel 6,963.5,2,Brazil,2022-11-15,False,1,2,2,1,1,eBay
+28,Motorola,Edge 50,633.39,3,USA,2024-07-01,True,4,2,1,1,3,Amazon
+18,Samsung,Galaxy Note 20,1095.35,4,UK,2023-10-30,True,4,3,3,3,3,Amazon
+33,Realme,Realme Narzo 70,508.61,3,Canada,2025-02-07,True,2,2,2,2,5,eBay
+37,Apple,iPhone 13,731.4,5,Brazil,2025-09-26,True,4,4,5,4,5,Amazon
+30,Xiaomi,Mi 13 Pro,453.7,4,Brazil,2024-04-11,True,4,3,2,5,3,BestBuy
+35,Samsung,Galaxy Z Flip,1143.5,3,Canada,2024-04-03,True,3,3,2,2,4,Flipkart
+32,OnePlus,OnePlus Nord 3,643.09,3,UK,2024-06-29,False,2,3,2,1,1,AliExpress
+25,Apple,iPhone 15 Pro,810.62,1,India,2024-09-20,True,1,1,1,1,1,Flipkart
+38,Samsung,Galaxy Note 20,418.36,3,India,2025-02-27,True,4,3,2,3,2,Flipkart
+35,Apple,iPhone 13,1160.42,1,Australia,2025-08-13,True,1,1,1,1,1,AliExpress
