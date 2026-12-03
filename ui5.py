@@ -1321,7 +1321,7 @@ elif opt == "About":
     st.info(
         """
         The Global Mobile Review Dashboard is an interactive
-        data analytics application built using Streamlit.
+        data analysis application built using Streamlit.
 
         It analyzes mobile reviews from different brands,
         countries, prices and feature ratings.
