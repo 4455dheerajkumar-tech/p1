@@ -9,7 +9,7 @@ import plotly.express as px
 # ================= PAGE CONFIG =================
 
 st.set_page_config(
-    page_title="Global Mobile Review",
+    page_title="Global Mobile Phone Review Analysis",
     page_icon="📱",
     layout="wide"
 )
@@ -58,7 +58,7 @@ with st.sidebar:
             "Home",
             "Dataset",
             "Normal Visualization",
-            "Advanced Analytics",
+            "Advanced Analysis",
             "About"
         ],
         icons=[
@@ -79,7 +79,7 @@ with st.sidebar:
         "Home",
         "Dataset",
         "Normal Visualization",
-        "Advanced Analytics"
+        "Advanced Analysis"
     ]:
 
         st.subheader("🔎 Filters")
@@ -154,7 +154,7 @@ else:
 if opt == "Home":
 
     st.title(
-        "📱 Global Mobile Review Dashboard"
+        "📱 Global Mobile Phone Review Dashboard"
     )
 
 
@@ -1014,12 +1014,12 @@ elif opt == "Normal Visualization":
             )
 
 # ==================================================
-# ADVANCED ANALYTICS
+# ADVANCED ANALYSIS
 # ==================================================
 
-elif opt == "Advanced Analytics":
+elif opt == "Advanced Analysis":
 
-    st.title("🚀 Advanced Analytics")
+    st.title("🚀 Advanced Analysis")
 
 
     advanced_tabs = st.tabs(
@@ -1415,5 +1415,5 @@ elif opt == "About":
 
 
     st.success(
-        "Developed as a Mobile Review Data Analytics Dashboard."
+        "Developed as a Mobile Review Data Analysis Dashboard."
     )
